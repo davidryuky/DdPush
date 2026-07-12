@@ -1,0 +1,6 @@
+{
+  "name": "DenDen Push",
+  "description": "Aplicativo para exibir popups interativos sobre a tela ao receber notificações, com ações rápidas para marcar como lido ou ignorar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

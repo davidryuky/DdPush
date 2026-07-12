@@ -1,0 +1,4 @@
+Para usar o seu próprio áudio de notificação personalizado:
+1. Renomeie o arquivo de som desejado para "alerta" (ex: alerta.mp3 ou alerta.wav).
+2. Cole o arquivo diretamente nesta pasta (/app/src/main/res/raw/).
+3. Recompile o aplicativo. O NotiPop irá detectar automaticamente e reproduzir este som em vez do som padrão do sistema!
